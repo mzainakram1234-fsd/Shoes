@@ -1,0 +1,345 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica;
+}
+
+header {
+    background-color: black;
+    height: 140px;
+    display: flex;
+    border-bottom: 1px solid rgb(255, 255, 255);
+}
+
+#headerp1 {
+    color: white;
+    font-size: 31px;
+    font-weight: bold;
+    margin-left: 3.5%;
+    padding-top: 23px;
+}
+
+#headerdiv1 {
+    margin-left: 27.5%;
+    margin-top: 1.4%;
+    background-color: gray;
+    height: 42px;
+    width: 17%;
+    border-radius: 10px;
+
+}
+
+#headerdiv1i {
+    color: rgb(185, 185, 185);
+    font-size: 23px;
+    margin-top: 4.5%;
+    position: relative;
+    margin-left: 78%;
+}
+
+#inputheader {
+    margin-left: 1%;
+    background-color: gray;
+    margin-top: 0.8%;
+    border: none;
+    height: 20px;
+    position: absolute;
+
+}
+
+#inputheader::placeholder {
+    color: rgb(185, 185, 185);
+
+}
+
+#nav {
+    margin-top: 6%;
+    margin-left: -35%;
+}
+
+#nav a {
+    padding-left: 40px;
+    color: white;
+    text-decoration: none;
+    font-size: 19px;
+    position: relative;
+}
+
+#headerp2 {
+    color: white;
+    margin-left: 86.5%;
+    position: absolute;
+    margin-top: 2.5%;
+    font-size: 19px;
+    border-bottom: 2px solid green;
+    width: 8.5%;
+}
+
+#section1img1 {
+    width: 100%;
+    position: relative;
+}
+
+#section1div1 {
+    background-color: rgb(55, 88, 55);
+    width: 55%;
+    height: 809px;
+    position: absolute;
+    z-index: 1;
+    margin-left: 22%;
+    margin-top: -66.5%;
+    border-radius: 50%;
+    clip-path: polygon(0 0, 100% 0, 135% 100%, 0 90%);
+
+}
+
+#section1 img {
+    height: 900px;
+    clip-path: polygon(0 0, 100% 0, 100% 90%, 0 80%);
+}
+
+#section1img2 {
+    width: 100%;
+    position: relative;
+}
+
+#section1p1 {
+    position: absolute;
+    margin-top: -57%;
+    margin-left: 10%;
+    border: 1px solid white;
+    /* padding: 20px; */
+    font-size: 60px;
+    font-weight: lighter;
+    color: rgb(55, 88, 55);
+}
+
+#section1div2 {
+    position: absolute;
+    margin-left: 67%;
+    margin-top: -58%;
+    z-index: 2;
+    font-size: 60px;
+    font-weight: bolder;
+    color: white;
+    line-height: 70px;
+}
+
+#section1a {
+    border: 1px solid white;
+    position: absolute;
+    margin-left: -24%;
+    z-index: 2;
+    margin-top: 30%;
+    padding: 6px;
+    background-color: black;
+}
+
+#section1a:hover {
+    background-color: white;
+    color: black;
+}
+
+#section1 a {
+    color: white;
+    font-size: 25px;
+    text-decoration: none;
+    font-weight: 1000;
+}
+
+#section2div1img1 {
+    height: 70px;
+    margin-left: 30%;
+}
+
+#section2div1 {
+    margin-top: -5%;
+    margin-left: 8%;
+    padding: 15px;
+}
+
+#secton2div1inner {
+    margin-top: 5%;
+}
+
+#section2div1p1 {
+    margin-top: 5%;
+    margin-left: 13%;
+    color: rgb(78, 78, 78);
+}
+
+#section2 {
+    display: flex;
+}
+
+
+#section3 {
+    margin-top: 5%;
+    clip-path: polygon(0 10%, 100% 0, 100% 90%, 0% 90%);
+    background-color: rgb(240, 240, 240);
+    height: 800px;
+    position: relative;
+}
+
+#section3div1img1 {
+    height: 800px;
+    margin-top: -1%;
+}
+
+#section3h1 {
+    margin-left: 60%;
+    margin-top: -45%;
+    font-size: 65px;
+}
+
+#section3sp1 {
+    margin-left: 60%;
+    margin-top: 3%;
+    position: absolute;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+#section3p1 {
+    margin-top: 7%;
+    margin-left: 60%;
+    width: 35%;
+}
+
+#section3div2btn {
+    margin-left: 60%;
+}
+
+#section3btn {
+    margin-top: 4%;
+    padding: 15px;
+    background-color: black;
+    width: 7%;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
+#section3div3num{
+    margin-left: 60%;
+    margin-top: 2%;
+}
+#section3div3num button{
+    padding: 7px;
+    width: 15%;
+    margin-right: 10px;
+    font-size: 20px;
+}
+#section3div3num button:hover{
+    color: white;
+    background-color: black;
+    border: none;
+    cursor: pointer;
+}
+#section3btn2{
+    margin-left: 82%;
+    margin-top: 3%;
+    padding: 8px;
+    width: 13%;
+    font-size: 20px;
+    font-weight: bolder;
+    background-color: white;
+}
+#section3btn2:hover{
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+#section4{
+    display: flex;
+}
+#section4img1{
+    height: 450px;
+}    
+#section4h1{
+    position: absolute;
+    margin-top: -20%;
+    font-size: 27px;
+}
+#section4div1{
+    margin-left: 8%;
+    margin-top: 8%;
+    position: relative;
+}
+#section5{
+    display: flex;
+    margin-top: 10%;
+}
+#section5img1{
+    height: 470px;
+    width: 35%;
+}
+#section5div1{
+    background-color: black;
+    width: 33%;
+}
+#section5div1h3{
+    margin-left: 20%;
+    margin-top: 25%;
+}
+#section5div1h1{
+    margin-top: 14%;
+    margin-left: 20%;
+    font-size: 38px;
+    position: relative;
+}
+#section5sp2{
+    margin-top: 15%;
+    margin-left: -6%;
+    position: absolute;
+}
+#section5btn1{
+    margin-top: 28%;
+    margin-left: 25%;
+    padding: 15px;
+    font-weight: bolder;
+    cursor: pointer;
+}
+footer{
+    margin-top: 7%;
+    margin-bottom: 4%;
+}
+#footerdiv1{
+    margin-left: 5%;
+}
+#footerdiv1 li{
+    list-style-type: none;
+    padding-top: 10px;
+    color: rgb(66, 66, 66);
+    cursor: pointer;
+    width: 13%;
+}
+#footerdiv1h4{
+    margin-bottom: 1%;
+}
+#footerdiv2{
+    margin-left: 72%;
+    margin-top: -12.2%;
+}
+#footerinput{
+    padding: 5px;
+    margin-top: 2%;
+}
+#footerdiv2btn{
+    height: 30px;
+    width: 12%;
+    background-color: black;
+    color: white;
+}
+#footerdiv3{
+    margin-left: 72%;
+    margin-top: 8%;
+}
+#footerdiv3h4{
+    margin-bottom: 3%;
+    position: relative;
+}
+#footerdiv3 i{
+    font-size: 21px;
+    margin-top: -3%;
+}
